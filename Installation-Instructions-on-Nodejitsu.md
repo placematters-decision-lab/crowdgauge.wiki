@@ -19,7 +19,7 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 1. Open the 'Apps' tab. Select your app on the side panel and then select the 'Environment variables' tab. Click 'Edit', then add these keys: COUCH_URL, REDIS_HOST, REDIS_KEY. You may need to click 'Edit' for each new key.
 1. Open the 'Databases' tab. You need to copy multiple variables, so use a new browser tab (or window).
 1. Click CouchDB on the left and then 'Add database'. 
-   * Copy the connection string and paste next to the COUCH_URL key.
+   * Copy the connection string and paste in the other window next to the COUCH_URL key under 'Environment variables'.
 1. Click one of the Redis options on the left and then 'Add database'. 
    * Copy the Host URL and paste it next to REDIS_HOST
    * Copy the Password and paste it next to REDIS_KEY
