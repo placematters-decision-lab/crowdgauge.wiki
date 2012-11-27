@@ -24,7 +24,7 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 1. Click one of the Redis options on the left and then 'Add database'. 
    * Copy the Host URL and paste it next to REDIS_HOST
    * Copy the Password and paste it next to REDIS_KEY
-
+1. Click 'Save'
 
 
 # Notes
