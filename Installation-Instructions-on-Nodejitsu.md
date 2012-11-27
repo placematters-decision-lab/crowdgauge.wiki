@@ -7,7 +7,6 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 
 # Clone crowdgauge from github
 1. Clone the github repository: https://github.com/placematters-decision-lab/crowdgauge.git
-1. Rename server/config.js.example to server/config.js
 1. By default, your application will be run from a subdomain on Nodejitsu (e.g. crowdgauge.jit.su). Open package.json in the root of the repository you just cloned and edit the 'subdomain' property from 'crowdgauge' to whatever you want as your unique URL on jit.su (jitsu will warn you later if its taken). 
 
 # Deploy your application
