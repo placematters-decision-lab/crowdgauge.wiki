@@ -1,1 +1,1 @@
-Welcome to the crowdgauge wiki!
+[Installation Instructions on NodeJitsu]
