@@ -1,1 +1,1 @@
-[Installation Instructions on NodeJitsu](Installation-Instructions-on-NodeJitsu)
+[Installation Instructions on NodeJitsu](wiki/Installation-Instructions-on-NodeJitsu)
