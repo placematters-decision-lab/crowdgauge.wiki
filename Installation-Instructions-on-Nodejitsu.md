@@ -25,9 +25,9 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
    * Copy the Password and paste it next to REDIS_KEY
 1. Click 'Save'
 
+# You're good to go
 Redeploy the application as per instructions above.
-
-To start building content, go to <your_subdomain>.jit.su/client/login/index.html.
+To start building content, go to <your_subdomain>.jit.su/client/contribute/index.html
 
 # Notes
 For the testing phase of crowdgauge (as per the instructions above) the application has not been packaged using NPM. Future versions will be installed as a module using NPM and these instructions are likely to change at that point.
