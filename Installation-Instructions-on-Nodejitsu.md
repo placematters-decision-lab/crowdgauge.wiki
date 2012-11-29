@@ -1,20 +1,20 @@
 CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server running Node. These instructions are for hosting on [Nodejitsu.com](http://nodejitsu.com/).
 
-# Jitsu setup
+### Jitsu setup
 1. Install Node.js (this will automatically install the package manager called NPM)
 1. Set up an account on [Nodejitsu.com](http://nodejitsu.com/) and follow the instructions in the email. Note: for some reason they include the Ubuntu-specific 'sudo' command in the instructions. If you're not on Ubuntu (or similar) just leave that first part off and run "npm install jitsu -g".
 1. As per the email instructions, you will be asked to confirm your account and set up a password.
 
-# Clone crowdgauge from github
+### Clone crowdgauge from github
 1. Clone the github repository: https://github.com/placematters-decision-lab/crowdgauge.git
 1. By default, your application will be run from a subdomain on Nodejitsu (e.g. crowdgauge.jit.su). Open package.json in the root of the repository you just cloned and edit the 'subdomain' property from 'crowdgauge' to whatever you want as your unique URL on jit.su (jitsu will warn you later if its taken). 
 
-# Deploy your application
+### Deploy your application
 1. Navigate a command window / terminal to the root of the crowdgauge folder you just cloned (where package.json resides).
 1. Run the command: jitsu deploy
 1. The application should upload and run, but it will probably return an error at this point because we still need to configure databases.
 
-# Database setup
+### Database setup
 1. Log in to the [Nodejitsu control panel](https://webops.nodejitsu.com/). 
 1. Open the 'Apps' tab. Select your app on the side panel and then select the 'Environment variables' tab. Click 'Edit', then add these keys: COUCH_URL, REDIS_HOST, REDIS_KEY. You may need to click 'Edit' for each new key.
 1. Open the 'Databases' tab. You need to copy multiple variables, so use a new browser tab (or window).
@@ -25,7 +25,7 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
    * Copy the Password and paste it next to REDIS_KEY
 1. Click 'Save'
 
-# You're good to go
+### You're good to go
 Redeploy the application as per instructions above.
 
 To start building content, go to your_subdomain.jit.su/client/contribute/index.html
