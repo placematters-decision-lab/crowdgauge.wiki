@@ -1,7 +1,7 @@
 CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server running Node. These instructions are for hosting on [Nodejitsu.com](http://nodejitsu.com/).
 
 ### Jitsu setup
-1. Install Node.js (this will automatically install the package manager called NPM)
+1. Install [Node.js](http://nodejs.org/) (this will automatically install the package manager called NPM)
 1. Set up an account on [Nodejitsu.com](http://nodejitsu.com/) and follow the instructions in the email. Note: for some reason they include the Ubuntu-specific 'sudo' command in the instructions. If you're not on Ubuntu (or similar) just leave that first part off and run "npm install jitsu -g".
 1. As per the email instructions, you will be asked to confirm your account and set up a password.
 
@@ -12,15 +12,15 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 ### Deploy your application
 1. Navigate a command window / terminal to the root of the crowdgauge folder you just cloned (where package.json resides).
 1. Run the command: jitsu deploy
-1. The application should upload and run, but it will probably return an error at this point because we still need to configure databases.
+1. The application should upload and attempt to run, but it will return an error at this point because we still need to configure databases.
 
 ### Database setup
 1. Log in to the [Nodejitsu control panel](https://webops.nodejitsu.com/). 
 1. Open the 'Apps' tab. Select your app on the side panel and then select the 'Environment variables' tab. Click 'Edit', then add these keys: COUCH_URL, REDIS_HOST, REDIS_KEY. You may need to click 'Edit' for each new key.
-1. Open the 'Databases' tab. You need to copy multiple variables, so use a new browser tab (or window).
+1. Open the 'Databases' tab. You need to copy multiple variables across so use a new browser tab (or window).
 1. Click CouchDB on the left and then 'Add database'. 
    * Copy the connection string and paste in the other window next to the COUCH_URL key under 'Environment variables'.
-1. Click one of the Redis options on the left and then 'Add database'. 
+1. Click on Redis (By Iriscouch) on the left and then 'Add database'. 
    * Copy the Host URL and paste it next to REDIS_HOST
    * Copy the Password and paste it next to REDIS_KEY
 1. Click 'Save'
