@@ -1,0 +1,2 @@
+### Login via Persona reports "audience mismatch: domain mismatch"
+This is probably because you have chosen to use a custom domain or <your_subdomain>.nodejitsu.com rather than <your_subdomain>.jit.su. The 'appURL' property that gets used by Persona is specified in the config.js file. By default this property uses the SUBDOMAIN environment variable that is automatically set by NodeJitsu and appends ".jit.su"
