@@ -27,5 +27,9 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 
 Redeploy the application as per instructions above.
 
+To start building content, go to <your_subdomain>.jit.su/client/login/index.html.
+
 # Notes
 For the testing phase of crowdgauge (as per the instructions above) the application has not been packaged using NPM. Future versions will be installed as a module using NPM and these instructions are likely to change at that point.
+
+If you run into problems, please see the troubleshooting page.
