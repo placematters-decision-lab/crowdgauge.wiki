@@ -36,6 +36,6 @@ Once you have everything set up, you probably want to [secure your CouchDB datab
 
 1. Go to the CouchDB URL (the one you copied into the COUCH_URL variable) and append /_utils/ at the end of the URL.
 2. Click the 'Fix this' link at the bottom right to set up a CouchDB username and password.
-3. Update your COUCH_URL environment variable: insert username:password@ as a prefix after 'https://'
+3. Update your COUCH_URL environment variable: insert username:password@ as a prefix after 'https://' - e.g. https://joe:cat1234@nodejitsudb1234567.iriscouch.com:6984/
 
 If you run into problems, please see the [troubleshooting page](Troubleshooting)
