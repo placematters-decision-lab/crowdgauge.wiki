@@ -37,7 +37,7 @@ To start building content, go to your_subdomain.jit.su/client/contribute/index.h
 ### Secure CouchDB
 Once you have everything set up, you probably want to [secure your CouchDB database](http://guide.couchdb.org/draft/security.html) which is completely open by default. 
 
-1. Go to the CouchDB URL (the one you copied into the COUCH_URL variable) and append /_utils/ at the end of the URL.
+1. Copy the CouchDB URL (the one you copied into the COUCH_URL variable) and append /_utils/ at the end. Hit that URL.
 2. Click the 'Fix this' link at the bottom right to set up a CouchDB username and password.
 3. Update your COUCH_URL environment variable: insert username:password@ as a prefix after 'https://' - it should look something like this: 
 ```
