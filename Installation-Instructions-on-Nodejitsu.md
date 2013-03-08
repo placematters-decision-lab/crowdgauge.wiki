@@ -26,7 +26,9 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
    * Copy the Password and paste it next to REDIS_KEY
 1. Click 'Save'
 
-TODO: add instructions for creating CouchDB user
+### Create CouchDB user
+1. Go to the CouchDB URL (the one you copied into the COUCH_URL variable) and append /_utils/ at the end of the URL.
+2. Click the 'Fix this' link at the bottom right to set up a CouchDB username and password.
 
 ### You're good to go
 Redeploy the application as per instructions above.
