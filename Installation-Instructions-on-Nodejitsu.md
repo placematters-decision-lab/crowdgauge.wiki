@@ -31,7 +31,7 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 2. Click the 'Fix this' link at the bottom right to set up a CouchDB username and password.
 
 ### You're good to go
-Redeploy the application as per instructions above.
+Redeploy the application as per the 'Deploy your application' instructions above.
 
 To start building content, go to your_subdomain.jit.su/client/contribute/index.html
 
