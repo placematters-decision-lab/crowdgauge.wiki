@@ -29,7 +29,7 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 ### You're good to go
 Redeploy the application as per the 'Deploy your application' instructions above.
 
-To start building content, go to your_subdomain.jit.su/client/contribute/index.html
+To start building content, go to your_subdomain.jit.su/client/contribute/index.html. You will be prompted to sign in with a [http://www.mozilla.org/en-US/persona/](Persona) account.
 
 ### Secure CouchDB
 Once you have everything set up, you probably want to [secure your CouchDB database](http://guide.couchdb.org/draft/security.html) which is completely open by default. 
