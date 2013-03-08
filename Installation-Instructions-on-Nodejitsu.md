@@ -26,16 +26,16 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
    * Copy the Password and paste it next to REDIS_KEY
 1. Click 'Save'
 
-### Create CouchDB user
-1. Go to the CouchDB URL (the one you copied into the COUCH_URL variable) and append /_utils/ at the end of the URL.
-2. Click the 'Fix this' link at the bottom right to set up a CouchDB username and password.
-
 ### You're good to go
 Redeploy the application as per the 'Deploy your application' instructions above.
 
 To start building content, go to your_subdomain.jit.su/client/contribute/index.html
 
-# Notes
-For the testing phase of crowdgauge (as per the instructions above) the application has not been packaged using NPM. Future versions will be installed as a module using NPM and these instructions are likely to change at that point.
+### Secure CouchDB
+Once you have everything set up, you probably want to [secure your CouchDB database](http://guide.couchdb.org/draft/security.html) which is completely open by default. 
+
+1. Go to the CouchDB URL (the one you copied into the COUCH_URL variable) and append /_utils/ at the end of the URL.
+2. Click the 'Fix this' link at the bottom right to set up a CouchDB username and password.
+3. Update your COUCH_URL environment variable: insert username:password@ as a prefix after 'https://'
 
 If you run into problems, please see the [troubleshooting page](Troubleshooting)
