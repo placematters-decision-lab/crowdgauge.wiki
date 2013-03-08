@@ -21,7 +21,7 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 COUCH_URL, REDIS_HOST, REDIS_PORT, REDIS_KEY
 ```
 1. Enter 6379 next to REDIS_PORT
-1. Open the 'Databases' tab. You are going to need to copy multiple variables across so use a new browser tab (or window).
+1. You are going to need to copy multiple variables across so use a new browser tab (or window). Open the 'Databases' tab.
 1. Click CouchDB on the left and add an IrisCouch database. 
    * Copy the connection string and paste in the other window next to the COUCH_URL key under 'Environment variables'.
 1. Click on Redis (By Iriscouch) on the left and then 'Add database'. 
