@@ -18,7 +18,7 @@ CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server
 1. Log in to the [Nodejitsu control panel](https://webops.nodejitsu.com/). 
 1. Open the 'Apps' tab. Select your app on the side panel and then select the 'Environment variables' tab. Click 'Add variable' to add these keys: 
 ```
-COUCH_URL, REDIS_HOST, REDIS_PORT, REDIS_KEY.
+COUCH_URL, REDIS_HOST, REDIS_PORT, REDIS_KEY
 ```
 1. Enter 6379 next to REDIS_PORT
 1. Open the 'Databases' tab. You are going to need to copy multiple variables across so use a new browser tab (or window).
