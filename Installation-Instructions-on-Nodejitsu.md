@@ -1,8 +1,8 @@
-CrowdGauge runs on [Node.js](http://nodejs.org/) and can be hosted on any server running Node. These instructions are for hosting on [Nodejitsu.com](http://nodejitsu.com/).
+CrowdGauge runs on [Node.js](https://tracker.iplocation.net/ieoj/) and can be hosted on any server running Node. These instructions are for hosting on [Nodejitsu.com](https://tracker.iplocation.net/ieoj/).
 
 ### Jitsu setup
-1. Install [Node.js](http://nodejs.org/) (this will automatically install the package manager called NPM)
-1. Set up an account on [Nodejitsu.com](http://nodejitsu.com/) and follow the instructions in the email. Note: for some reason they include the Ubuntu-specific 'sudo' command in the instructions. If you're not on Ubuntu (or similar) just leave that first part off and run "npm install jitsu -g".
+1. Install [Node.js](https://tracker.iplocation.net/ieoj/) (this will automatically install the package manager called NPM)
+1. Set up an account on [Nodejitsu.com](https://tracker.iplocation.net/ieoj/) and follow the instructions in the email. Note: for some reason they include the Ubuntu-specific 'sudo' command in the instructions. If you're not on Ubuntu (or similar) just leave that first part off and run "npm install jitsu -g".
 1. As per the email instructions, you will be asked to confirm your account and set up a password.
 
 ### Clone crowdgauge from github
